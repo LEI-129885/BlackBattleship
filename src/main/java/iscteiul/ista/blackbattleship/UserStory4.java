@@ -48,7 +48,8 @@ public class UserStory4 {
     }
 
     /**
-     * Fecha ou aceita um eventual diálogo/banner de consentimento caso esteja visível.
+     * Fecha ou aceita um eventual diálogo/banner de consentimento caso esteja visível,
+     * incluindo se estiver dentro de um {@code iframe}.
      */
     public void aceitarConsentimentoSeExistir() {
         if (tentarClicarConsentimentoNoContextoAtual()) {
@@ -56,7 +57,6 @@ public class UserStory4 {
             return;
         }
 
-        // Caso o banner esteja dentro de um iframe do Funding Choices
         var iframes = driver.findElements(By.cssSelector("iframe[id*='fc-'], iframe[src*='fundingchoices'], iframe[src*='consent']"));
         for (WebElement frame : iframes) {
             try {
@@ -73,6 +73,11 @@ public class UserStory4 {
         }
     }
 
+    /**
+     * Procura e clica num botão de consentimento no contexto DOM atual.
+     *
+     * @return {@code true} se conseguiu clicar num botão de consentimento; {@code false} caso contrário.
+     */
     private boolean tentarClicarConsentimentoNoContextoAtual() {
         By[] possiveisBotoes = {
                 By.cssSelector(".fc-cta-consent, .fc-choice-button, button.fc-cta-consent"),
@@ -105,15 +110,14 @@ public class UserStory4 {
     }
 
     /**
-     * Seleciona o campo do nome do torneio e preenche o valor indicado,
+     * Preenche o campo do nome do torneio com o valor indicado,
      * disparando o evento {@code input} para atualizar o estado do formulário.
      *
      * @param nomeTorneio nome a atribuir ao torneio.
      */
     public void preencherNomeTorneio(String nomeTorneio) {
-        WebElement campoNome = wait.until(ExpectedConditions.elementToBeClickable(tournamentNameInput));
-        campoNome.click();
-        pausar(500);
+        aceitarConsentimentoSeExistir();
+        wait.until(ExpectedConditions.visibilityOfElementLocated(tournamentNameInput));
 
         JavascriptExecutor js = (JavascriptExecutor) driver;
         js.executeScript(
