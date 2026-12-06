@@ -1,0 +1,249 @@
+{
+  "id": "8da40b2b-d9b6-44a0-8360-0c2d22515682",
+  "version": "2.0",
+  "name": "TestSuite_131590",
+  "url": "https://papergames.io",
+  "tests": [{
+    "id": "06ced6f1-43c8-458a-98af-382c87b894a8",
+    "name": "UserStoryTest11",
+    "commands": [{
+      "id": "0cb08dbb-0c08-4e14-b8ad-edd77e92e29b",
+      "comment": "Abrir a página do jogo Batalha Naval",
+      "command": "open",
+      "target": "/en/battleship",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "8db5fd1d-35cd-40aa-b15b-f9982ea0df7c",
+      "comment": "Definir o tamanho da janela do browser",
+      "command": "setWindowSize",
+      "target": "947x680",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "2bf59f1b-3e78-45a3-9d43-5b4d4660283e",
+      "comment": "Consultar a secção de regras e instruções do jogo",
+      "command": "click",
+      "target": "css=.cms-content > h2:nth-child(2)",
+      "targets": [
+        ["css=.cdk-focused > .hide-if-collapsed", "css:finder"],
+        ["xpath=//ul[3]/li/a/span", "xpath:position"],
+        ["xpath=//span[contains(.,'Batalha Naval')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }]
+  }, {
+    "id": "dc73db19-16cd-4fec-95f3-4895aced44e6",
+    "name": "UserStoryTest12",
+    "commands": [{
+      "id": "a63d3dea-60bc-4958-b85a-b476266ddb12",
+      "comment": "Abrir a página do jogo Batalha Naval",
+      "command": "open",
+      "target": "/en/battleship",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "696c688e-819a-449e-b519-2c213c82fd2d",
+      "comment": "Definir o tamanho da janela do browser",
+      "command": "setWindowSize",
+      "target": "1295x695",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "9af9d7cb-740a-4c1f-a898-33751925092f",
+      "comment": "Abrir o menu de definições da plataforma",
+      "command": "click",
+      "target": "xpath=//span[3]",
+      "targets": [
+        ["css=.cdk-focused > .mat-mdc-button-touch-target", "css:finder"],
+        ["xpath=//span[3]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "f02e24eb-a513-4be6-a007-89c185da4483",
+      "comment": "Abrir o seletor de idiomas",
+      "command": "click",
+      "target": "css=.pg-form > .pg-form-row > label",
+      "targets": [
+        ["css=.pg-form > .pg-form-row > label", "css:finder"],
+        ["xpath=//mat-dialog-container[@id='mat-mdc-dialog-serverApp0']/div/div/app-settings-dialog/app-dialog-layout/div/section/div/div/div/div/label", "xpath:idRelative"],
+        ["xpath=//div/div/label", "xpath:position"],
+        ["xpath=//label[contains(.,'Idioma')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "0d17e8a6-10e3-470f-8d0e-f673bd8f0311",
+      "comment": "Selecionar o novo idioma da interface",
+      "command": "click",
+      "target": "xpath=//div[@id='mat-menu-panel-serverApp0']/div/button[2]/span",
+      "targets": [
+        ["css=.cdk-focused > .mat-mdc-menu-item-text", "css:finder"],
+        ["xpath=//div[@id='mat-menu-panel-serverApp0']/div/button[2]/span", "xpath:idRelative"],
+        ["xpath=//button[2]/span", "xpath:position"],
+        ["xpath=//span[contains(.,'English')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }]
+  }, {
+    "id": "e64a487f-98ad-46d1-bd32-ead0fcfdd2dc",
+    "name": "UserStoryTest13",
+    "commands": [{
+      "id": "5b8f0f79-6ca2-489d-90a7-2947daed4e75",
+      "comment": "Abrir a página inicial da plataforma PaperGames",
+      "command": "open",
+      "target": "/pt-br/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "5733bdfb-f8bc-4985-bc23-961784c44158",
+      "comment": "Definir o tamanho da janela do browser",
+      "command": "setWindowSize",
+      "target": "576x674",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "22cda306-10af-4054-8d5f-3acfc27f8bba",
+      "comment": "Selecionar o jogo Batalha Naval",
+      "command": "click",
+      "target": "css=.game-item:nth-child(1) .img-fluid",
+      "targets": [
+        ["css=.game-item:nth-child(1) .img-fluid", "css:finder"],
+        ["xpath=//img[@alt='Batalha Naval']", "xpath:img"],
+        ["xpath=//a/div/div/img", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "1bb59328-2abb-4927-9e42-d33b0a95a388",
+      "comment": "Iniciar uma partida contra o robot",
+      "command": "click",
+      "target": "css=.w-100:nth-child(2) > .btn .flex-grow-1",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn .flex-grow-1", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span[2]/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "0f89fb13-0839-423d-9cc3-e219a71f3784",
+      "comment": "Aguardar o carregamento do tabuleiro",
+      "command": "pause",
+      "target": "2000",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "573717b2-73eb-421a-ad3d-b8943c3e0064",
+      "comment": "Clicar no botão para abortar a partida",
+      "command": "click",
+      "target": "xpath=//button[contains(.,'Abort')]",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "63d2dc47-6716-475c-b74a-df90882bbe1c",
+      "comment": "Confirmar o cancelamento da partida",
+      "command": "click",
+      "target": "css=.btn-danger",
+      "targets": [
+        ["css=.btn-danger", "css:finder"],
+        ["xpath=(//button[@type='button'])[3]", "xpath:attributes"],
+        ["xpath=//mat-dialog-container[@id='mat-mdc-dialog-serverApp0']/div/div/app-confirm-leave-dialog/app-dialog-layout/div/footer/button[2]", "xpath:idRelative"],
+        ["xpath=//footer/button[2]", "xpath:position"]
+      ],
+      "value": ""
+    }]
+  }, {
+    "id": "a8a05cd2-01d1-4c9d-bc8f-d74e569100b0",
+    "name": "UserStoryTest14",
+    "commands": [{
+      "id": "57daae82-5c6d-4559-9d92-b077f294f4b7",
+      "comment": "Abrir a página inicial da plataforma PaperGames",
+      "command": "open",
+      "target": "/pt-br/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "34ef129d-e9d5-4021-8dfb-10be864e0e3d",
+      "comment": "Definir o tamanho da janela do browser",
+      "command": "setWindowSize",
+      "target": "576x674",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "47d54f2b-a7e5-4112-9e9b-9a72700f056f",
+      "comment": "Selecionar o jogo Batalha Naval",
+      "command": "click",
+      "target": "css=.game-item:nth-child(1) .img-fluid",
+      "targets": [
+        ["css=.game-item:nth-child(1) .img-fluid", "css:finder"],
+        ["xpath=//img[@alt='Batalha Naval']", "xpath:img"],
+        ["xpath=//a/div/div/img", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "faace836-ff83-41ca-a815-3d4a3a779b01",
+      "comment": "Abrir o menu lateral de navegação",
+      "command": "click",
+      "target": "xpath=//span/button/span[3]",
+      "targets": [
+        ["css=.cdk-focused > .mat-mdc-button-touch-target", "css:finder"],
+        ["xpath=//span/button/span[3]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "2a020a01-089d-4f42-bce8-13ceb48338ac",
+      "comment": "Aceder à página da lista de torneios",
+      "command": "click",
+      "target": "xpath=//span[contains(.,'Meus torneios')]",
+      "targets": [
+        ["css=.cdk-focused > .hide-if-collapsed", "css:finder"],
+        ["xpath=//ul[3]/li[2]/a/span", "xpath:position"],
+        ["xpath=//span[contains(.,'Meus torneios')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }]
+  }, {
+    "id": "a1f2a1d1-15f0-479f-9de2-0c0ac375262e",
+    "name": "UserStoryTest15",
+    "commands": [{
+      "id": "96a55c55-37d5-42ca-8b0c-592ce5b80982",
+      "comment": "Abrir a página inicial da plataforma PaperGames",
+      "command": "open",
+      "target": "/pt-br/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "6f3c0b40-705a-4cf9-9ebf-f9a1cfdf9199",
+      "comment": "Definir o tamanho da janela do browser",
+      "command": "setWindowSize",
+      "target": "1280x800",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "10722b79-a0d3-4073-8cdc-2ac4e79746db",
+      "comment": "Clicar no botão para aceder à página de autenticação",
+      "command": "click",
+      "target": "css=.btn-outline-dark",
+      "targets": [
+        ["css=.btn-outline-dark", "css:finder"],
+        ["xpath=//button", "xpath:position"],
+        ["xpath=//button[contains(.,'Entrar')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "bb1d542c-9687-49c4-ae20-1e5358e55a00",
+      "comment": "Aguardar",
+      "command": "pause",
+      "target": "1500",
+      "targets": [],
+      "value": ""
+    }]
+  }],
+  "suites": [{
+    "id": "00a7b5ae-6594-4252-997e-65d9160cf2dd",
+    "name": "Default Suite",
+    "persistSession": false,
+    "parallel": false,
+    "timeout": 300,
+    "tests": []
+  }],
+  "urls": ["https://papergames.io/"],
+  "plugins": []
+}
