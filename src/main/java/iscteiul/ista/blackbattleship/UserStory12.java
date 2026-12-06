@@ -35,8 +35,9 @@ public class UserStory12 {
     private final By languageSelector = By.cssSelector(".pg-form > .pg-form-row > label");
 
     /** Localizador da segunda opção de idioma no menu pendente. */
-    private final By secondLanguageOption = By.xpath("//div[contains(@class,'mat-mdc-menu-panel')]//button[2]/span");
-
+    private final By secondLanguageOption = By.xpath(
+            "//div[contains(@class,'mat-mdc-menu-panel')]//button[not(contains(.,'English'))][1]"
+    );
     /**
      * Construtor da classe Page Object para a User Story 12.
      *

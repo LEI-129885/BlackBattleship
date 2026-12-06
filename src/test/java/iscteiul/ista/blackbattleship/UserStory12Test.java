@@ -5,6 +5,7 @@ import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.chrome.ChromeDriver;
+import static org.junit.jupiter.api.Assertions.assertNotEquals;
 
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
@@ -45,6 +46,7 @@ public class UserStory12Test {
     public void testChangeInterfaceLanguage() throws InterruptedException {
         userStory12.openPage();
         Thread.sleep(1000);
+        String initialUrl = userStory12.getCurrentUrl();
 
         userStory12.openSettingsMenu();
         Thread.sleep(1000);
@@ -54,8 +56,9 @@ public class UserStory12Test {
 
         userStory12.selectNewLanguage();
         Thread.sleep(1500);
+        String updatedUrl = userStory12.getCurrentUrl();
 
-        assertTrue(userStory12.getCurrentUrl().contains("papergames.io"),
-                "A plataforma PaperGames deveria continuar carregada após alterar o idioma.");
+        assertNotEquals(initialUrl, updatedUrl,
+                "O URL deveria ter mudado após a alteração do idioma da interface.");
     }
 }
