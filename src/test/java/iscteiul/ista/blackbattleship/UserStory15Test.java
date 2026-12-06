@@ -49,7 +49,6 @@ public class UserStory15Test {
         userStory15.openLoginPage();
         Thread.sleep(1500);
 
-        assertTrue(userStory15.getCurrentUrl().contains("papergames.io"),
-                "A página de autenticação na plataforma PaperGames deveria estar carregada.");
-    }
+        assertTrue(userStory15.isLoginInterfaceDisplayed(),
+                "A página ou formulário de login deveria estar visível após clicar em Entrar.");}
 }

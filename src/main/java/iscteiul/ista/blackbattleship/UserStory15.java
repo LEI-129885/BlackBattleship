@@ -93,4 +93,23 @@ public class UserStory15 {
     public String getCurrentUrl() {
         return driver.getCurrentUrl();
     }
+
+    /**
+     * Verifica se a página ou o formulário/diálogo de autenticação foi apresentado.
+     *
+     * @return {@code true} se o URL corresponder à autenticação ou se o diálogo/formulário de login estiver visível.
+     */
+    public boolean isLoginInterfaceDisplayed() {
+        try {
+            return wait.until(d -> {
+                String url = d.getCurrentUrl().toLowerCase();
+                if (url.contains("login") || url.contains("auth") || url.contains("entrar")) {
+                    return true;
+                }
+                return !d.findElements(By.cssSelector("mat-dialog-container, form input")).isEmpty();
+            });
+        } catch (TimeoutException e) {
+            return false;
+        }
+    }
 }
