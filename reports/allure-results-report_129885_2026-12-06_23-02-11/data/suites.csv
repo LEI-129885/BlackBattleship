@@ -1,0 +1,5 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","3197","US18 - View a player's profile","","2026-12-06","passed","2026-12-06","","iscteiul.ista.blackbattleship.selenide.tests.PlayerProfileTest","iscteiul.ista.blackbattleship.selenide.tests.PlayerProfileTest","testViewPlayerProfile"
+"","4000","US17 - Personalize platform settings","","2026-12-06","passed","2026-12-06","","iscteiul.ista.blackbattleship.selenide.tests.SettingsTest","iscteiul.ista.blackbattleship.selenide.tests.SettingsTest","testPersonalizePlatformSettings"
+"","6079","US19 - Configure a game with a friend","","2026-12-06","passed","2026-12-06","","iscteiul.ista.blackbattleship.selenide.tests.FriendGameSettingsTest","iscteiul.ista.blackbattleship.selenide.tests.FriendGameSettingsTest","testConfigureGameWithFriend"
+"","3307","US16 - Consult the Battleship FAQ","","2026-12-06","passed","2026-12-06","","iscteiul.ista.blackbattleship.selenide.tests.FAQTest","iscteiul.ista.blackbattleship.selenide.tests.FAQTest","testConsultFAQ"
