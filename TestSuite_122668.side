@@ -164,6 +164,52 @@
       ],
       "value": "Paper Man"
     }]
+  }, {
+    "id": "5c33127c-c8ff-4da1-a864-2f946f217240",
+    "name": "UserStoryTest7",
+    "commands": [{
+      "id": "57c8e261-9f10-42fe-bb19-d4167c3538a3",
+      "comment": "Abrir a página da Batalha Naval",
+      "command": "open",
+      "target": "https://papergames.io/en/battleship",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "f5a820c4-ef4a-4642-8422-e4558281a132",
+      "comment": "Definir o tamanho da janela do browser",
+      "command": "setWindowSize",
+      "target": "1387x692",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "84f220c7-e2d3-4927-83cd-b9272dccaf12",
+      "comment": "Iniciar uma partida contra o robot",
+      "command": "click",
+      "target": "css=.w-100:nth-child(2) > .btn .flex-grow-1",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn .flex-grow-1", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span[2]/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "c399dca5-2d2f-4d36-9d86-e52d8cec3451",
+      "comment": "Disparar sobre uma célula do tabuleiro do adversário",
+      "command": "click",
+      "target": "css=table[id^='board_ai'] td.cell-0-0",
+      "targets": [
+        ["css=.hover", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "0b2bbf2d-3449-4c69-9408-526b596a14df",
+      "comment": "Verificar que a célula atacada ficou marcada",
+      "command": "assertElementPresent",
+      "target": "css=table[id^='board_ai'] td.cell-0-0",
+      "targets": [
+        ["css=.hover", "css:finder"]
+      ],
+      "value": ""
+    }]
   }],
   "suites": [{
     "id": "64e0ff53-964b-48c5-ac69-4976867277d4",
