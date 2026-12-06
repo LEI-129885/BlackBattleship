@@ -1,0 +1,272 @@
+{
+  "id": "328caafe-2c17-4e85-85e5-29f73913ea0b",
+  "version": "2.0",
+  "name": "TestSuite_129885",
+  "url": "https://papergames.io/en/battleship",
+  "tests": [{
+    "id": "ed78754a-348a-4005-8829-fca998322da7",
+    "name": "UserStoryTest16",
+    "commands": [{
+      "id": "ee8fe885-a1ad-4241-9e3d-b6a6cab75303",
+      "comment": "Open the Battleship homepage",
+      "command": "open",
+      "target": "https://papergames.io/en/battleship",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "29a4c3dc-5671-44f6-8f21-fff085d7084c",
+      "comment": "Initialize window dimension",
+      "command": "setWindowSize",
+      "target": "1296x768",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "e14a288d-66bc-41f3-b19d-92d6989c3767",
+      "comment": "Scroll to FAQ section",
+      "command": "runScript",
+      "target": "document.evaluate(\"//*[normalize-space()='Frequently asked questions']\", document, null, XPathResult.FIRST_ORDERED_NODE_TYPE, null).singleNodeValue?.scrollIntoView({behavior: 'smooth', block: 'center'});",
+      "targets": [],
+      "value": ""
+    }]
+  }, {
+    "id": "84a10d4b-2300-4cca-9ef8-fb586bcb5240",
+    "name": "UserStoryTest17",
+    "commands": [{
+      "id": "9c21f470-2b6b-4844-99ba-652824bac2dd",
+      "comment": "Open the Battleship homepage",
+      "command": "open",
+      "target": "https://papergames.io/en/battleship",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "75af1fc2-14e9-4302-a0b3-5d05b92eed00",
+      "comment": "Initialize window dimension",
+      "command": "setWindowSize",
+      "target": "1296x768",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "dad3804a-8a3d-4bb8-bfb4-b0d618446694",
+      "comment": "Click the general settings icon",
+      "command": "click",
+      "target": "css=.cdk-focused > .mat-mdc-button-touch-target",
+      "targets": [
+        ["css=.cdk-focused > .mat-mdc-button-touch-target", "css:finder"],
+        ["xpath=//span[3]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "3523e338-9f63-47e3-a841-7cefa64e8e6a",
+      "comment": "Activate or deactivate the sound setting",
+      "command": "click",
+      "target": "css=#settings-sound-button .mdc-switch__icons",
+      "targets": [
+        ["css=#settings-sound-button .mdc-switch__icons", "css:finder"],
+        ["xpath=//button[@id='settings-sound-button']/span[2]/span/span[3]", "xpath:idRelative"],
+        ["xpath=//span[2]/span/span[3]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "e745cfed-fd3d-4495-b4e0-7528d1d656a7",
+      "comment": "\tActivate or deactivate the music setting",
+      "command": "click",
+      "target": "css=#settings-music-button .mdc-switch__icons",
+      "targets": [
+        ["css=#settings-music-button .mdc-switch__icons", "css:finder"],
+        ["xpath=//button[@id='settings-music-button']/span[2]/span/span[3]", "xpath:idRelative"],
+        ["xpath=//div[2]/mat-slide-toggle/div/button/span[2]/span/span[3]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "772c7baa-40c4-471c-8ac8-d1ff6cc97b36",
+      "comment": "Activate or deactivate the vibration setting",
+      "command": "click",
+      "target": "css=#settings-vibrations-button .mdc-switch__icons",
+      "targets": [
+        ["css=#settings-vibrations-button .mdc-switch__icons", "css:finder"],
+        ["xpath=//button[@id='settings-vibrations-button']/span[2]/span/span[3]", "xpath:idRelative"],
+        ["xpath=//div[3]/mat-slide-toggle/div/button/span[2]/span/span[3]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "cdc3016f-ac22-42d1-ae9c-f71012d5f158",
+      "comment": "Change the interface appearance by activating or deactivating dark mode",
+      "command": "click",
+      "target": "css=#settings-dark-mode-button .mdc-switch__icons",
+      "targets": [
+        ["css=#settings-dark-mode-button .mdc-switch__icons", "css:finder"],
+        ["xpath=//button[@id='settings-dark-mode-button']/span[2]/span/span[3]", "xpath:idRelative"],
+        ["xpath=//div[4]/mat-slide-toggle/div/button/span[2]/span/span[3]", "xpath:position"]
+      ],
+      "value": ""
+    }]
+  }, {
+    "id": "803620e6-f272-4094-990a-6fa727684170",
+    "name": "UserStoryTest18",
+    "commands": [{
+      "id": "11c8fa11-9f04-4a4d-96a7-ea46fa322252",
+      "comment": "Open the Battleship homepage",
+      "command": "open",
+      "target": "https://papergames.io/en/battleship",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "d75d634f-8673-4753-aa51-a2178b846a0a",
+      "comment": "Initialize window dimension",
+      "command": "setWindowSize",
+      "target": "1296x768",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "604805a1-fc9c-49fc-8e1b-84a43de4b4e8",
+      "comment": "Navigate through the page to locate a player's name or avatar and select a player to access their profile",
+      "command": "click",
+      "target": "css=.item:nth-child(1) .text-truncate",
+      "targets": [
+        ["css=.item:nth-child(1) .text-truncate", "css:finder"],
+        ["xpath=//div/span", "xpath:position"],
+        ["xpath=//span[contains(.,'JAPIT')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }]
+  }, {
+    "id": "6617a9c0-3314-492e-8e67-10e0e4e63772",
+    "name": "UserStoryTest19",
+    "commands": [{
+      "id": "9aa8118a-d41c-44f6-b06d-8cd1d8f45a60",
+      "comment": "Open the Battleship homepage",
+      "command": "open",
+      "target": "https://papergames.io/en/battleship",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "d0480d15-0a23-4bf9-b3f5-d0afa21144d0",
+      "comment": "Initialize window dimension",
+      "command": "setWindowSize",
+      "target": "1296x768",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "71db6d95-4a48-4bb9-9541-39c672555e9c",
+      "comment": "Click the game settings icon for 'Play with a friend'",
+      "command": "click",
+      "target": "css=.cdk-focused > .mat-mdc-button-touch-target",
+      "targets": [
+        ["css=.cdk-focused > .mat-mdc-button-touch-target", "css:finder"],
+        ["xpath=//span[2]/button/span[3]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "ea4808ab-06f8-435f-8dd5-9aeced79b289",
+      "comment": "Click 'Custom options'",
+      "command": "click",
+      "target": "css=.btn-sm:nth-child(2)",
+      "targets": [
+        ["css=.btn-sm:nth-child(2)", "css:finder"],
+        ["xpath=//mat-dialog-container[@id='mat-mdc-dialog-serverApp0']/div/div/app-game-settings-dialog/form/app-dialog-layout/div/section/div/div/div[2]/div[4]/button[2]", "xpath:idRelative"],
+        ["xpath=//button[2]", "xpath:position"],
+        ["xpath=//button[contains(.,'Custom options')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "2e3d8919-200d-4896-ab7d-92ab08f465a7",
+      "comment": "Click 'Time per turn'",
+      "command": "click",
+      "target": "css=#mat-select-serverApp14 svg",
+      "targets": [
+        ["css=#mat-select-serverApp14 svg", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "a5f59725-aece-475f-b3ed-d1cf0ffd156f",
+      "comment": "Select time per turn",
+      "command": "click",
+      "target": "id=mat-option-serverApp102",
+      "targets": [
+        ["id=mat-option-serverApp102", "id"],
+        ["css=#mat-option-serverApp102", "css:finder"],
+        ["xpath=//mat-option[@id='mat-option-serverApp102']", "xpath:attributes"],
+        ["xpath=//div[@id='mat-select-serverApp14-panel']/mat-option", "xpath:idRelative"],
+        ["xpath=//mat-option", "xpath:position"],
+        ["xpath=//mat-option[contains(.,'10 seconds')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "0548e664-761a-45ac-9dab-7980cb1bdab6",
+      "comment": "Click 'Minutes per player'",
+      "command": "click",
+      "target": "css=#mat-select-serverApp15 svg",
+      "targets": [
+        ["css=#mat-select-serverApp15 svg", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "a595c1bd-b871-489f-bd9c-75dc75706649",
+      "comment": "Select minutes per player",
+      "command": "click",
+      "target": "id=mat-option-serverApp110",
+      "targets": [
+        ["id=mat-option-serverApp110", "id"],
+        ["css=#mat-option-serverApp110", "css:finder"],
+        ["xpath=//mat-option[@id='mat-option-serverApp110']", "xpath:attributes"],
+        ["xpath=//div[@id='mat-select-serverApp15-panel']/mat-option[4]", "xpath:idRelative"],
+        ["xpath=//mat-option[4]", "xpath:position"],
+        ["xpath=//mat-option[contains(.,'5 minutes')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "d5be2614-c5b3-4ec1-ab56-2ee8fa053163",
+      "comment": "Click 'Save settings'",
+      "command": "click",
+      "target": "css=.gap-1:nth-child(2)",
+      "targets": [
+        ["css=.gap-1:nth-child(2)", "css:finder"],
+        ["xpath=//mat-dialog-container[@id='mat-mdc-dialog-serverApp4']/div/div/app-game-settings-dialog/form/app-dialog-layout/div/footer/app-juicy-button/button/span[2]", "xpath:idRelative"],
+        ["xpath=//footer/app-juicy-button/button/span[2]", "xpath:position"],
+        ["xpath=//span[contains(.,'Save settings')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }]
+  }, {
+    "id": "cb5a2787-c2a6-4144-bf11-f4bbad6f5bf2",
+    "name": "UserStoryTest20",
+    "commands": [{
+      "id": "801a2f8a-c03f-4116-86e9-c45182d1579a",
+      "comment": "Open the Battleship homepage",
+      "command": "open",
+      "target": "https://papergames.io/en/battleship",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "fa2e5400-17ce-4a2b-97d3-25a7bd2ff430",
+      "comment": "Initialize window dimension",
+      "command": "setWindowSize",
+      "target": "1296x768",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "23845ac1-c7cb-489c-8754-9b7bf6d1e9bb",
+      "comment": "Click 'Friends'",
+      "command": "click",
+      "target": "linkText=Friends",
+      "targets": [
+        ["linkText=Friends", "linkText"],
+        ["css=.cdk-focused", "css:finder"],
+        ["xpath=//a[contains(@href, '/en/friends')]", "xpath:href"],
+        ["xpath=//li[2]/a", "xpath:position"],
+        ["xpath=//a[contains(.,'Friends')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }]
+  }],
+  "suites": [{
+    "id": "34452848-7ac8-4aa9-b542-3ddef3862938",
+    "name": "Default Suite",
+    "persistSession": false,
+    "parallel": false,
+    "timeout": 300,
+    "tests": []
+  }],
+  "urls": ["https://papergames.io/en/battleship"],
+  "plugins": []
+}
