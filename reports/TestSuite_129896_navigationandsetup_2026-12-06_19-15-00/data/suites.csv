@@ -1,0 +1,6 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","29304","testNavegarNaLoja()","","2026-12-06","passed","2026-12-06","","iscteiul.ista.blackbattleship.navigationandsetup.ShopTest","iscteiul.ista.blackbattleship.navigationandsetup.ShopTest","testNavegarNaLoja"
+"","4702","testConsultarHistoricoDePartidas()","","2026-12-06","passed","2026-12-06","","iscteiul.ista.blackbattleship.navigationandsetup.HistoryTest","iscteiul.ista.blackbattleship.navigationandsetup.HistoryTest","testConsultarHistoricoDePartidas"
+"","22299","testCriarTorneioConfigurarNomeEModo()","","2026-12-06","passed","2026-12-06","","iscteiul.ista.blackbattleship.navigationandsetup.CreateTournamentTest","iscteiul.ista.blackbattleship.navigationandsetup.CreateTournamentTest","testCriarTorneioConfigurarNomeEModo"
+"","5439","testConsultarGuiasDeJogo()","","2026-12-06","passed","2026-12-06","","iscteiul.ista.blackbattleship.navigationandsetup.GameGuidesTest","iscteiul.ista.blackbattleship.navigationandsetup.GameGuidesTest","testConsultarGuiasDeJogo"
+"","23109","testJogarContraRobot()","","2026-12-06","passed","2026-12-06","","iscteiul.ista.blackbattleship.navigationandsetup.PlayVsRobotTest","iscteiul.ista.blackbattleship.navigationandsetup.PlayVsRobotTest","testJogarContraRobot"
