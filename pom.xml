@@ -13,7 +13,7 @@
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     <maven.compiler.target>23</maven.compiler.target>
     <maven.compiler.source>23</maven.compiler.source>
-<junit.version>6.0.1</junit.version>  </properties>
+<junit.version>5.11.3</junit.version>  </properties>
 
   <dependencies>
     <dependency>
