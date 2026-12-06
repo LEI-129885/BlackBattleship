@@ -320,6 +320,46 @@
       ],
       "value": ""
     }]
+  }, {
+    "id": "9558d3d1-eea8-430f-881b-5748ecd6c8f2",
+    "name": "UserStoryTest10",
+    "commands": [{
+      "id": "335f9ef2-34a4-4dc8-bcd5-f580e5f82a91",
+      "comment": "Abrir a página da Batalha Naval",
+      "command": "open",
+      "target": "https://papergames.io/en/battleship",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "80eae7a6-2065-4e6a-b844-6ef631dba1c5",
+      "comment": "Definir o tamanho da janela do browser",
+      "command": "setWindowSize",
+      "target": "1387x692",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "77dc508a-0e35-48a7-918b-2ac9d67e175f",
+      "comment": "Verificar que o ranking mostra o nome do 1.º jogador",
+      "command": "assertElementPresent",
+      "target": "css=tr.item:nth-child(1) span.player-name",
+      "targets": [
+        ["css=.item:nth-child(1) .text-truncate", "css:finder"],
+        ["xpath=//div/span", "xpath:position"],
+        ["xpath=//span[contains(.,'JAPIT')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "7fa56586-174d-4dcd-8dc8-9eb90e643dca",
+      "comment": "Verificar que o ranking mostra a pontuação do 1.º jogador",
+      "command": "assertElementPresent",
+      "target": "css=tr.item:nth-child(1) td.text-end",
+      "targets": [
+        ["css=.item:nth-child(1) > .text-end", "css:finder"],
+        ["xpath=//td[4]", "xpath:position"],
+        ["xpath=//td[contains(.,'2470')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }]
   }],
   "suites": [{
     "id": "64e0ff53-964b-48c5-ac69-4976867277d4",
