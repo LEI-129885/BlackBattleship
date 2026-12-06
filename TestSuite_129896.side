@@ -1,0 +1,324 @@
+{
+  "id": "6eb837cd-e16e-4484-ab5a-6e8756135ad3",
+  "version": "2.0",
+  "name": "TestSuite_129896",
+  "url": "https://papergames.io/en/battleship",
+  "tests": [{
+    "id": "d9a2dd2f-fa63-4d07-a42b-a7b31e3ac900",
+    "name": "UserStoryTest1",
+    "commands": [{
+      "id": "676dd8e5-151c-49bb-80dc-86d4619faeac",
+      "comment": "Abrir a página da Batalha Naval",
+      "command": "open",
+      "target": "https://papergames.io/en/battleship",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "43f664bd-824b-48bf-8829-2dfbfef0d2d1",
+      "comment": "Definir dimensão da janela",
+      "command": "setWindowSize",
+      "target": "712x877",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "8af60a7f-0093-4f51-b70d-46cf7b7c56c8",
+      "comment": "Abrir menu lateral",
+      "command": "click",
+      "target": "css=.cdk-focused > .mat-mdc-button-touch-target",
+      "targets": [
+        ["css=.cdk-focused > .mat-mdc-button-touch-target", "css:finder"],
+        ["xpath=//span/button/span[3]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "0949ceaf-88d5-4dab-bd5c-ac3bfbb231a3",
+      "comment": "Clicar na opção Game guides",
+      "command": "click",
+      "target": "xpath=//span[contains(.,'Game guides')]",
+      "targets": [
+        ["css=.cdk-focused > .hide-if-collapsed", "css:finder"],
+        ["xpath=//li[14]/a/span", "xpath:position"],
+        ["xpath=//span[contains(.,'Game guides')]", "xpath:innerText"]
+      ],
+      "value": "",
+      "opensWindow": true,
+      "windowHandleName": "win7178",
+      "windowTimeout": 2000
+    }, {
+      "id": "7605394e-b42f-40fb-9943-47b6501f7903",
+      "comment": "Mudar para a aba dos guias de jogo",
+      "command": "selectWindow",
+      "target": "handle=${win7178}",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "11eb1fa5-d4d2-45e3-984e-29c03757c06c",
+      "comment": "Verificar título Game Guides",
+      "command": "assertText",
+      "target": "css=h1",
+      "targets": [],
+      "value": "Game Guides"
+    }]
+  }, {
+    "id": "0a2d1269-ebcd-433b-a541-8278ecd75a5c",
+    "name": "UserStoryTest2",
+    "commands": [{
+      "id": "0e856bcc-d7bb-4dc0-80d6-1d8f3ce44fc5",
+      "comment": "Abrir página da Batalha Naval",
+      "command": "open",
+      "target": "https://papergames.io/en/battleship",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "5cb1834e-63db-4178-8c65-1d90354c2a8e",
+      "comment": "Definir dimensão da janela",
+      "command": "setWindowSize",
+      "target": "712x877",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "edb7cdb4-462a-45db-a9f0-6d2620a75037",
+      "comment": "Abrir menu lateral",
+      "command": "click",
+      "target": "css=.cdk-focused > .mat-mdc-button-touch-target",
+      "targets": [
+        ["css=.cdk-focused > .mat-mdc-button-touch-target", "css:finder"],
+        ["xpath=//span/button/span[3]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "8bd8ba57-798f-4bf6-adde-d7ca3816f014",
+      "comment": "Clicar em History",
+      "command": "click",
+      "target": "css=.cdk-focused > .hide-if-collapsed",
+      "targets": [
+        ["css=.cdk-focused > .hide-if-collapsed", "css:finder"],
+        ["xpath=//li[3]/a/span", "xpath:position"],
+        ["xpath=//span[contains(.,'History')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "849b86d0-a3ce-4117-9389-dbd6b1a131de",
+      "comment": "Selecionar partida no histórico",
+      "command": "click",
+      "target": "css=.py-0:nth-child(1) > .user-profile",
+      "targets": [
+        ["css=.py-0:nth-child(1) > .user-profile", "css:finder"],
+        ["xpath=//td/div/div", "xpath:position"]
+      ],
+      "value": ""
+    }]
+  }, {
+    "id": "d2beb79f-5c3a-4fe9-afc8-d5791e8d5b77",
+    "name": "UserStoryTest3",
+    "commands": [{
+      "id": "63e086db-e55c-4e64-a585-9868379f867e",
+      "comment": "Abrir página da Batalha Naval",
+      "command": "open",
+      "target": "https://papergames.io/en/battleship",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "ae75b1f6-0f08-4b06-81bf-b63ef02555ed",
+      "comment": "Definir dimensão da janela",
+      "command": "setWindowSize",
+      "target": "712x877",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "13df539c-5cd8-4b0d-901a-c8a9934c6996",
+      "comment": "Abrir menu lateral",
+      "command": "click",
+      "target": "css=.cdk-focused > .mat-mdc-button-touch-target",
+      "targets": [
+        ["css=.cdk-focused > .mat-mdc-button-touch-target", "css:finder"],
+        ["xpath=//span/button/span[3]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "fe998974-94da-4dfd-99fc-91083c6283a8",
+      "comment": "Clicar na opção Shop",
+      "command": "click",
+      "target": "css=.cdk-focused > .hide-if-collapsed",
+      "targets": [
+        ["css=.cdk-focused > .hide-if-collapsed", "css:finder"],
+        ["xpath=//ul[2]/li[2]/a/span", "xpath:position"],
+        ["xpath=//span[contains(.,'Shop')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "07bcb710-0f47-4f73-aa89-05b84d01a57f",
+      "comment": "Aceder à secção de Emojis",
+      "command": "click",
+      "target": "css=.box-shadow-1:nth-child(3) .w-75",
+      "targets": [
+        ["css=.box-shadow-1:nth-child(3) .w-75", "css:finder"],
+        ["xpath=//img[@alt='Emojis']", "xpath:img"],
+        ["xpath=//div[3]/a/div/img", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "64dc64e2-4de3-4ef0-a208-2c9e58c1bd0f",
+      "comment": "Voltar à página da Loja",
+      "command": "click",
+      "target": "linkText=Shop",
+      "targets": [
+        ["linkText=Shop", "linkText"],
+        ["css=.xng-breadcrumb-link", "css:finder"],
+        ["xpath=//a[contains(text(),'Shop')]", "xpath:link"],
+        ["xpath=(//a[contains(@href, '/en/shop')])[2]", "xpath:href"],
+        ["xpath=//ol/li/a", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "71d37a3e-0263-41af-a5c7-cdfd82db37c2",
+      "comment": "Aceder à secção de Avatares",
+      "command": "click",
+      "target": "css=.box-shadow-1:nth-child(2) .w-75",
+      "targets": [
+        ["css=.box-shadow-1:nth-child(2) .w-75", "css:finder"],
+        ["xpath=//img[@alt='Monsters']", "xpath:img"],
+        ["xpath=//div[2]/a/div/img", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "cf36ac29-46d8-4773-b9ba-d361324cb0ec",
+      "comment": "Voltar à página principal da Loja",
+      "command": "click",
+      "target": "linkText=Shop",
+      "targets": [
+        ["linkText=Shop", "linkText"],
+        ["css=.xng-breadcrumb-link", "css:finder"],
+        ["xpath=//a[contains(text(),'Shop')]", "xpath:link"],
+        ["xpath=(//a[contains(@href, '/en/shop')])[2]", "xpath:href"],
+        ["xpath=//ol/li/a", "xpath:position"]
+      ],
+      "value": ""
+    }]
+  }, {
+    "id": "1b25cf77-9e9b-4bf9-a8bd-45541ee91d3e",
+    "name": "UserStoryTest4",
+    "commands": [{
+      "id": "f067e7a3-d6b0-4615-8f67-ac3634a4bce9",
+      "comment": "Abrir página da Batalha Naval",
+      "command": "open",
+      "target": "https://papergames.io/en/battleship",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "f75ff609-a39b-49f5-be4b-9256196c51d3",
+      "comment": "Definir dimensão da janela",
+      "command": "setWindowSize",
+      "target": "712x877",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "f55900a3-7387-48a4-b144-0eb9641922be",
+      "comment": "Clicar na opção Create tournament",
+      "command": "click",
+      "target": "css=.position-relative > .front",
+      "targets": [
+        ["css=.position-relative > .front", "css:finder"],
+        ["xpath=//a/span[2]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "5667e7ce-dfdc-4b9b-ae29-2726ece871ba",
+      "comment": "Selecionar o campo do nome do torneio",
+      "command": "click",
+      "target": "id=tf-name",
+      "targets": [
+        ["id=tf-name", "id"],
+        ["css=#tf-name", "css:finder"],
+        ["xpath=//input[@id='tf-name']", "xpath:attributes"],
+        ["xpath=//input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "47464d95-7f72-42e8-8c10-6433c857550b",
+      "comment": "Escrever o nome do torneio",
+      "command": "executeScript",
+      "target": "var el = document.getElementById('tf-name'); el.value = 'Torneio Teste'; el.dispatchEvent(new Event('input', { bubbles: true }));",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "8dc94690-6c8d-4f50-ac01-4f9c44b982c8",
+      "comment": "Alterar o modo do torneio",
+      "command": "click",
+      "target": "css=.mat-mdc-tooltip-trigger:nth-child(2) > .choice__label",
+      "targets": [
+        ["css=.mat-mdc-tooltip-trigger:nth-child(2) > .choice__label", "css:finder"],
+        ["xpath=//label[2]/span", "xpath:position"],
+        ["xpath=//span[contains(.,'Bracket')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }]
+  }, {
+    "id": "dda9c223-c902-41aa-a3fb-8b44d7b9a95e",
+    "name": "UserStoryTest5",
+    "commands": [{
+      "id": "f34d147e-1505-474d-8616-3f6784f4db31",
+      "comment": "Abrir página da Batalha Naval",
+      "command": "open",
+      "target": "https://papergames.io/en/battleship",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "0435ee3c-a489-4094-8f68-abe1557e357f",
+      "comment": "Definir dimensão da janela",
+      "command": "setWindowSize",
+      "target": "712x877",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "10da9475-f20a-437c-abe8-8da0c40e4986",
+      "comment": "Clicar na opção Play vs Robot",
+      "command": "click",
+      "target": "css=.w-100:nth-child(2) > .btn .flex-grow-1",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn .flex-grow-1", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span[2]/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "c1190188-544d-424f-9c06-f9941ab0cef0",
+      "comment": "Introduzir o nickname do jogador",
+      "command": "executeScript",
+      "target": "var el = document.querySelector('.input-xl'); el.value = 'laraf_129896'; el.dispatchEvent(new Event('input', { bubbles: true }));",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "fca22967-b662-4537-9104-e6e4024d0fde",
+      "comment": "Confirmar o nickname",
+      "command": "click",
+      "target": "css=.p-3 > .btn",
+      "targets": [
+        ["css=.p-3 > .btn", "css:finder"],
+        ["xpath=//button[@type='submit']", "xpath:attributes"],
+        ["xpath=//mat-dialog-container[@id='mat-mdc-dialog-serverApp0']/div/div/app-guest-registration-dialog/form/app-dialog-layout/div/footer/button", "xpath:idRelative"],
+        ["xpath=//footer/button", "xpath:position"],
+        ["xpath=//button[contains(.,'Continue')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "89a52277-5d00-4a74-825c-26e1bf622f1c",
+      "comment": "Iniciar a partida contra o robot",
+      "command": "click",
+      "target": "css=.hover",
+      "targets": [
+        ["css=.hover", "css:finder"]
+      ],
+      "value": ""
+    }]
+  }],
+  "suites": [{
+    "id": "245068da-8050-4b81-8186-06c9d6beb1a2",
+    "name": "Default Suite",
+    "persistSession": false,
+    "parallel": false,
+    "timeout": 300,
+    "tests": []
+  }],
+  "urls": ["https://papergames.io/", "https://papergames.io/en/battleship"],
+  "plugins": []
+}
