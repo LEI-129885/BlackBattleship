@@ -147,4 +147,13 @@ public class UserStory13 {
     public String getCurrentUrl() {
         return driver.getCurrentUrl();
     }
+
+    /**
+     * Verifica se o utilizador regressou ao ecrã principal do jogo após abortar a partida.
+     *
+     * @return {@code true} se o botão de iniciar partida contra o robot voltar a estar visível.
+     */
+    public boolean isBackToBattleshipLobby() {
+        return wait.until(ExpectedConditions.visibilityOfElementLocated(playVsRobotButton)).isDisplayed();
+    }
 }

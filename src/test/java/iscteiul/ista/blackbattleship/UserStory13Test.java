@@ -59,7 +59,6 @@ public class UserStory13Test {
         userStory13.confirmAbortMatch();
         Thread.sleep(1500);
 
-        assertTrue(userStory13.getCurrentUrl().contains("papergames.io"),
-                "A plataforma PaperGames deveria continuar carregada após abortar a partida.");
-    }
+        assertTrue(userStory13.isBackToBattleshipLobby(),
+                "Após abortar a partida, deveria regressar ao ecrã principal do jogo Batalha Naval.");}
 }
