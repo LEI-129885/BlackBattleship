@@ -35,28 +35,28 @@ public class UserStory17Test {
         settingsPage.openPage();
         settingsPage.openSettings();
         // Toggle sound and verify state change
-        boolean soundBefore = settingsPage.isSettingEnabled("settings-sound-button");
+        boolean soundBefore = settingsPage.isSoundEnabled();
         settingsPage.toggleSound();
-        settingsPage.waitForSettingStateChange("settings-sound-button", soundBefore);
-        boolean soundAfter = settingsPage.isSettingEnabled("settings-sound-button");
+        settingsPage.waitForSoundStateChange(soundBefore);
+        boolean soundAfter = settingsPage.isSoundEnabled();
         assertNotEquals(soundBefore, soundAfter, "The sound setting should change state.");
         // Toggle music and verify state change
-        boolean musicBefore = settingsPage.isSettingEnabled("settings-music-button");
+        boolean musicBefore = settingsPage.isMusicEnabled();
         settingsPage.toggleMusic();
-        settingsPage.waitForSettingStateChange("settings-music-button", musicBefore);
-        boolean musicAfter = settingsPage.isSettingEnabled("settings-music-button");
+        settingsPage.waitForMusicStateChange(musicBefore);
+        boolean musicAfter = settingsPage.isMusicEnabled();
         assertNotEquals(musicBefore, musicAfter, "The music setting should change state.");
         // Toggle vibration and verify state change
-        boolean vibrationBefore = settingsPage.isSettingEnabled("settings-vibrations-button");
+        boolean vibrationBefore = settingsPage.isVibrationEnabled();
         settingsPage.toggleVibration();
-        settingsPage.waitForSettingStateChange("settings-vibrations-button", vibrationBefore);
-        boolean vibrationAfter = settingsPage.isSettingEnabled("settings-vibrations-button");
+        settingsPage.waitForVibrationStateChange(vibrationBefore);
+        boolean vibrationAfter = settingsPage.isVibrationEnabled();
         assertNotEquals(vibrationBefore, vibrationAfter, "The vibration setting should change state.");
         // Toggle dark mode and verify state change
-        boolean darkModeBefore = settingsPage.isSettingEnabled("settings-dark-mode-button");
+        boolean darkModeBefore = settingsPage.isDarkModeEnabled();
         settingsPage.toggleDarkMode();
-        settingsPage.waitForSettingStateChange("settings-dark-mode-button", darkModeBefore);
-        boolean darkModeAfter = settingsPage.isSettingEnabled("settings-dark-mode-button");
+        settingsPage.waitForDarkModeStateChange(darkModeBefore);
+        boolean darkModeAfter = settingsPage.isDarkModeEnabled();
         assertNotEquals(darkModeBefore, darkModeAfter, "The dark mode setting should change state.");
     }
 

@@ -107,7 +107,7 @@ public class UserStory17 {
      * @param settingId ID of the setting button
      * @return true if the setting is enabled
      */
-    public boolean isSettingEnabled(String settingId) {
+    private boolean isSettingEnabled(String settingId) {
         By switchLocator = By.id(settingId);
         WebElement setting = wait.until(ExpectedConditions.presenceOfElementLocated(switchLocator));
         return "true".equals(setting.getAttribute("aria-checked"));
@@ -119,7 +119,7 @@ public class UserStory17 {
      * @param settingId ID of the setting button
      * @param previousState previous state of the setting
      */
-    public void waitForSettingStateChange(String settingId, boolean previousState) {
+    private void waitForSettingStateChange(String settingId, boolean previousState) {
         By switchLocator = By.id(settingId);
         wait.until(driver -> {
             WebElement setting = driver.findElement(switchLocator);
@@ -138,5 +138,37 @@ public class UserStory17 {
             Thread.currentThread().interrupt();
             throw new RuntimeException("Execution was interrupted.", e);
         }
+    }
+
+    public boolean isSoundEnabled() {
+        return isSettingEnabled("settings-sound-button");
+    }
+
+    public boolean isMusicEnabled() {
+        return isSettingEnabled("settings-music-button");
+    }
+
+    public boolean isVibrationEnabled() {
+        return isSettingEnabled("settings-vibrations-button");
+    }
+
+    public boolean isDarkModeEnabled() {
+        return isSettingEnabled("settings-dark-mode-button");
+    }
+
+    public void waitForSoundStateChange(boolean previousState) {
+        waitForSettingStateChange("settings-sound-button", previousState);
+    }
+
+    public void waitForMusicStateChange(boolean previousState) {
+        waitForSettingStateChange("settings-music-button", previousState);
+    }
+
+    public void waitForVibrationStateChange(boolean previousState) {
+        waitForSettingStateChange("settings-vibrations-button", previousState);
+    }
+
+    public void waitForDarkModeStateChange(boolean previousState) {
+        waitForSettingStateChange("settings-dark-mode-button", previousState);
     }
 }
