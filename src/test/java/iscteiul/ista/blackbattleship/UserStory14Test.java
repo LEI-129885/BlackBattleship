@@ -56,7 +56,6 @@ public class UserStory14Test {
         userStory14.openTournamentsPage();
         Thread.sleep(1500);
 
-        assertTrue(userStory14.getCurrentUrl().contains("papergames.io"),
-                "A página de torneios na plataforma PaperGames deveria estar carregada.");
-    }
+        assertTrue(userStory14.isTournamentsPageDisplayed(),
+                "A página ou secção da lista de torneios deveria estar aberta.");}
 }

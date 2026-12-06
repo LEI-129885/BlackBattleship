@@ -35,8 +35,7 @@ public class UserStory14 {
     private final By sideMenuButton = By.xpath("//span/button/span[3]");
 
     /** Localizador da opção "Meus torneios" no menu lateral. */
-    private final By myTournamentsLink = By.xpath("//span[contains(.,'Meus torneios')]");
-
+    private final By myTournamentsLink = By.xpath("//*[self::a or self::button][contains(.,'Meus torneios')]");
     /**
      * Construtor da classe Page Object para a User Story 14.
      *
@@ -112,5 +111,27 @@ public class UserStory14 {
      */
     public String getCurrentUrl() {
         return driver.getCurrentUrl();
+    }
+
+    /**
+     * Verifica se o acesso à secção de torneios foi efetuado (apresentando a lista de torneios
+     * ou a mensagem de autenticação necessária para "Meus torneios").
+     *
+     * @return {@code true} se a página de torneios ou o aviso de autenticação estiver visível.
+     */
+    public boolean isTournamentsPageDisplayed() {
+        try {
+            return wait.until(d -> {
+                String url = d.getCurrentUrl().toLowerCase();
+                if (url.contains("tournament") || url.contains("torneio")) {
+                    return true;
+                }
+                return !d.findElements(By.xpath(
+                        "//*[self::h1 or self::h2 or self::h3 or self::p][contains(., 'Você não está autenticado')]"
+                )).isEmpty();
+            });
+        } catch (TimeoutException e) {
+            return false;
+        }
     }
 }
