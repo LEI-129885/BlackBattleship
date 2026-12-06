@@ -253,7 +253,7 @@
       "id": "a1b2618c-1b87-4d53-91af-8fbdb7c2f1df",
       "comment": "Disparar a bomba sobre uma célula do tabuleiro do adversário",
       "command": "click",
-      "target": "css=.cell-4-4 > .hover",
+      "target": "css=table[id^='board_ai'] td.cell-4-4",
       "targets": [
         ["css=.cell-4-4 > .hover", "css:finder"]
       ],
@@ -269,6 +269,56 @@
         ["xpath=//button[3]/span", "xpath:position"]
       ],
       "value": "1"
+    }]
+  }, {
+    "id": "c3878b16-efbd-4b7d-aff7-53fe455d6ed5",
+    "name": "UserStoryTest9",
+    "commands": [{
+      "id": "6fbaf54e-baac-49a7-843b-19a8ffccd0d7",
+      "comment": "Abrir a página da Batalha Naval",
+      "command": "open",
+      "target": "https://papergames.io/en/battleship",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "24c22ad4-5f72-4931-b2f0-7532a710a789",
+      "comment": "Definir o tamanho da janela do browser",
+      "command": "setWindowSize",
+      "target": "1387x692",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "f6a12b3e-f4c0-4081-a41a-85885d93083b",
+      "comment": "Escolher jogar com um amigo",
+      "command": "click",
+      "target": "css=.w-100:nth-child(1) > .btn-lg .flex-grow-1",
+      "targets": [
+        ["css=.w-100:nth-child(1) > .btn-lg .flex-grow-1", "css:finder"],
+        ["xpath=//app-juicy-button/button/span[2]/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "2b335fac-1119-4c83-b961-d78164232737",
+      "comment": "Copiar o link de convite",
+      "command": "click",
+      "target": "css=.copy-text > span",
+      "targets": [
+        ["css=.copy-text > span", "css:finder"],
+        ["xpath=//app-copy-text/div/span", "xpath:position"],
+        ["xpath=//span[contains(.,'https://papergames.io/en/r/Sv2gjHzyh/373')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "c99b718d-5c65-406f-9442-971cd5d2b652",
+      "comment": "Verificar que o link de convite foi copiado",
+      "command": "assertElementPresent",
+      "target": "css=app-copy-text span.bounceIn",
+      "targets": [
+        ["css=.bounceIn", "css:finder"],
+        ["xpath=//app-copy-text/div/span", "xpath:position"],
+        ["xpath=//span[contains(.,'https://papergames.io/en/r/Sv2gjHzyh/373')]", "xpath:innerText"]
+      ],
+      "value": ""
     }]
   }],
   "suites": [{
