@@ -57,7 +57,8 @@ public class UserStory18 {
     public void openPlayerProfile() {
         WebElement player = wait.until(ExpectedConditions.elementToBeClickable(playerName));
         player.click();
-        pauseBetweenActions();
+        wait.until(ExpectedConditions.visibilityOfElementLocated(profilePanel));
+        pauseAfterProfileOpens();
     }
 
     /**
@@ -75,11 +76,11 @@ public class UserStory18 {
     }
 
     /**
-     * Pauses briefly to make interactions more similar to human usage.
+     * Pauses briefly after the profile opens so it remains visible.
      */
-    private void pauseBetweenActions() {
+    private void pauseAfterProfileOpens() {
         try {
-            Thread.sleep(700);
+            Thread.sleep(1500);
         } catch (InterruptedException e) {
             Thread.currentThread().interrupt();
             throw new RuntimeException("Execution was interrupted.", e);
