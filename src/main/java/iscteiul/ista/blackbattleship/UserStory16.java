@@ -27,31 +27,66 @@ public class UserStory16 {
      */
     public UserStory16(WebDriver driver) {
         this.driver = driver;
-        this.wait = new WebDriverWait(driver, Duration.ofSeconds(10));
+        this.wait = new WebDriverWait(driver, Duration.ofSeconds(15));
     }
 
     /**
-     * Opens the Battleship homepage.
+     * Opens the Battleship homepage and handles the cookie consent prompt.
      */
     public void openPage() {
         driver.get("https://papergames.io/en/battleship");
+        By declineCookieButton = By.xpath("//button[.//p[normalize-space()='Do not consent']]");
+        try {
+            WebDriverWait shortWait = new WebDriverWait(driver, Duration.ofSeconds(3));
+            shortWait.until(ExpectedConditions.elementToBeClickable(declineCookieButton)).click();
+            pauseBetweenActions();
+        } catch (org.openqa.selenium.TimeoutException ignored) {
+            // Cookie consent was not displayed
+        }
+        wait.until(ExpectedConditions.presenceOfElementLocated(faqHeading));
     }
 
     /**
-     * Scrolls to the FAQ section.
+     * Scrolls to the FAQ section and waits until it is in the viewport.
      */
     public void scrollToFAQ() {
         WebElement faq = wait.until(ExpectedConditions.presenceOfElementLocated(faqHeading));
         ((JavascriptExecutor) driver).executeScript("arguments[0].scrollIntoView({behavior: 'smooth', block: 'center'});", faq);
-        wait.until(ExpectedConditions.visibilityOf(faq));
+        wait.until(driver -> {
+            Object result = ((JavascriptExecutor) driver).executeScript(
+                    "const rect = arguments[0].getBoundingClientRect();" +
+                            "return rect.top >= 0 && rect.bottom <= window.innerHeight;",
+                    faq
+            );
+            return Boolean.TRUE.equals(result);
+        });
+        pauseBetweenActions();
     }
 
     /**
-     * Checks whether the FAQ heading is displayed.
+     * Checks whether the FAQ heading is visible in the browser viewport.
      *
      * @return true if the FAQ heading is visible
      */
     public boolean isFAQDisplayed() {
-        return wait.until(ExpectedConditions.visibilityOfElementLocated(faqHeading)).isDisplayed();
+        WebElement faq = wait.until(ExpectedConditions.visibilityOfElementLocated(faqHeading));
+        Object result = ((JavascriptExecutor) driver).executeScript(
+                "const rect = arguments[0].getBoundingClientRect();" +
+                        "return rect.top >= 0 && rect.bottom <= window.innerHeight;",
+                faq
+        );
+        return Boolean.TRUE.equals(result);
+    }
+
+    /**
+     * Pauses briefly to make interactions more similar to human usage.
+     */
+    private void pauseBetweenActions() {
+        try {
+            Thread.sleep(1000);
+        } catch (InterruptedException e) {
+            Thread.currentThread().interrupt();
+            throw new RuntimeException("Execution was interrupted.", e);
+        }
     }
 }
