@@ -210,6 +210,66 @@
       ],
       "value": ""
     }]
+  }, {
+    "id": "92dade25-50ae-45f0-96ed-c7a781666514",
+    "name": "UserStoryTest8",
+    "commands": [{
+      "id": "2dd780f9-2099-420f-93be-8fea8c081f02",
+      "comment": "Abrir a página da Batalha Naval",
+      "command": "open",
+      "target": "https://papergames.io/en/battleship",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "b66df744-9289-488b-bfe9-bd5f0d7be727",
+      "comment": "Definir o tamanho da janela do browser",
+      "command": "setWindowSize",
+      "target": "1387x692",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "44749780-bd32-4af7-bff4-63167c55c1b3",
+      "comment": "Iniciar uma partida contra o robot",
+      "command": "click",
+      "target": "css=.w-100:nth-child(2) > .btn .flex-grow-1",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn .flex-grow-1", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span[2]/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "573a3dd3-fdc1-4a3b-b5d5-0f015e850031",
+      "comment": "Selecionar a arma especial (bomba)",
+      "command": "click",
+      "target": "css=.weapon-button:nth-child(3) > img",
+      "targets": [
+        ["css=.weapon-button:nth-child(3) > img", "css:finder"],
+        ["xpath=//img[@alt='missile']", "xpath:img"],
+        ["xpath=//div[@id='player_weapons']/button[3]/img", "xpath:idRelative"],
+        ["xpath=//button[3]/img", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "a1b2618c-1b87-4d53-91af-8fbdb7c2f1df",
+      "comment": "Disparar a bomba sobre uma célula do tabuleiro do adversário",
+      "command": "click",
+      "target": "css=.cell-4-4 > .hover",
+      "targets": [
+        ["css=.cell-4-4 > .hover", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "b0900250-a648-4da5-99a5-ac9f9c55b1e2",
+      "comment": "Verificar que resta 1 bomba depois de a usar",
+      "command": "assertText",
+      "target": "css=.weapon-button:nth-child(3) > .badge",
+      "targets": [
+        ["css=.weapon-button:nth-child(3) > .badge", "css:finder"],
+        ["xpath=//div[@id='player_weapons']/button[3]/span", "xpath:idRelative"],
+        ["xpath=//button[3]/span", "xpath:position"]
+      ],
+      "value": "1"
+    }]
   }],
   "suites": [{
     "id": "64e0ff53-964b-48c5-ac69-4976867277d4",
