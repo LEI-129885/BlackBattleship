@@ -10,7 +10,7 @@ import static com.codeborne.selenide.Condition.visible;
 import static com.codeborne.selenide.Selenide.$;
 
 /**
- * Classe base das páginas-objeto da test suite "Partida e Lobby".
+ * Classe base das páginas-objeto da test suite "Match and Lobby".
  * <p>
  * Reúne o comportamento comum a todas as páginas do papergames.io:
  * recusar o aviso de cookies e escrever o nickname quando o site o pede.

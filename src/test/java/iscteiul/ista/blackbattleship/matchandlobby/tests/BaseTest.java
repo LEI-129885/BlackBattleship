@@ -16,7 +16,7 @@ import static com.codeborne.selenide.Selenide.closeWebDriver;
 import static com.codeborne.selenide.Selenide.open;
 
 /**
- * Configuração comum dos testes da test suite "Partida e Lobby".
+ * Configuração comum dos testes da test suite "Match and Lobby".
  * <p>
  * Antes de cada teste abre a página da Batalha Naval e recusa os cookies;
  * depois de cada teste fecha o browser. Os passos do Selenide são enviados
@@ -25,7 +25,7 @@ import static com.codeborne.selenide.Selenide.open;
  * @author Beatriz Afonso (122668)
  */
 @Epic("Batalha Naval — testes de aceitação")
-@Feature("Partida e Lobby")
+@Feature("Match and Lobby")
 @Owner("Beatriz Afonso (122668)")
 public abstract class BaseTest {
 
