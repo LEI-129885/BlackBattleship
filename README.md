@@ -7,6 +7,9 @@
 | LEI           | Jessica Chen     | 129885 |
 | LEI           | Beatriz Afonso   | 122668 |
 
+## Vídeo de Demonstração
+[TestSuites](https://youtu.be/zIZy2BEDcuQ)
+
 ## Scrum Product Backlog — Batalha Naval (PaperGames.io)
 
 1. **User Story 1 — Consultar os guias de jogos da plataforma:** Enquanto jogador, quero aceder à página de guias de jogo (`/docs/game-guides/`) para consultar a documentação e os guias disponíveis na plataforma.
